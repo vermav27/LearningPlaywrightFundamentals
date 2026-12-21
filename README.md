@@ -528,3 +528,10 @@ After running the command, a browser window opens. Perform the actions you want 
 
 Testing area in t1
 Testing area in t2
+I am t1. I am king.
+
+I am t1. I am king.
+
+I am t1. I am king.
+
+I am t1. I am king.
