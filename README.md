@@ -524,3 +524,5 @@ After running the command, a browser window opens. Perform the actions you want 
 19. Read the assertions cheat sheet in `tests/17_Assertions`.
 20. Learn hooks, `test.step()`, and serial mode from `tests/18_TestHooks`.
 21. Revise the **Interview Questions** section before Playwright interviews.
+
+Testing area in t2
